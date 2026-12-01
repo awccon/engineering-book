@@ -3,6 +3,16 @@
 Every update to the book is logged here, newest first. Updates are proposed as pull
 requests, reviewed, then merged.
 
+## 2026-12-01
+
+- Book I, Chapter 1: .NET 11 (STS, with C# 15) shipped on November 10, 2026; the book still targets .NET 10 (LTS).
+- Book XIII, Chapter 7: .NET 8 and .NET 9 reached end of support on November 10, 2026; .NET 11 is supported until November 2028.
+- Book IV, Chapter 3: PostgreSQL 19 was released on November 19, 2026 (REPACK CONCURRENTLY, ON CONFLICT DO SELECT, WAIT FOR LSN, JIT off by default); examples still target PostgreSQL 18.
+- Book IV, Chapter 7: EF Core 11 shipped with .NET 11 and requires it; the book stays on EF Core 10.
+- Book VII, Chapter 2: ASP.NET Core 11 generates OpenAPI 3.2 documents by default.
+- Book XIV, Chapter 1: Aspire 17.0 (November 2026) requires .NET 10+ and deprecates `AddProject<T>` in favor of `AddDotnetProject`.
+- Re-verified and updated the "as of" month on 5 other callouts (.NET support policy link, PostgreSQL 18 examples, TypeScript 7.0, React 19, Agent Framework).
+
 ## 2026-11-01
 
 - Book V, Chapter 2: Node.js 26 is now Active LTS (since October 28, 2026); Node.js 24 is in Maintenance LTS; annual release schedule from Node.js 27.
