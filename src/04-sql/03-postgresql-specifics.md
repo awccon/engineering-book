@@ -1,8 +1,11 @@
 # PostgreSQL Specifics
 
-> **🔄 Current (as of October 2026):** PostgreSQL 18 is the current major version
-> (released September 2025), adding asynchronous I/O for faster reads, a built-in
-> `uuidv7()` function, virtual generated columns, and OAuth authentication support.
+> **🔄 Current (as of December 2026):** This book targets PostgreSQL 18 (released September
+> 2025), which added asynchronous I/O for faster reads, a built-in `uuidv7()` function,
+> virtual generated columns, and OAuth authentication support. PostgreSQL 19 (released
+> November 2026) is the newest major version, adding `REPACK (CONCURRENTLY)` to rewrite
+> tables without blocking, `INSERT ... ON CONFLICT DO SELECT`, and `WAIT FOR LSN` for
+> read-your-writes on standbys; it also turns JIT off by default.
 > PostgreSQL ships a new major version every year, each supported for five years.
 
 PostgreSQL has become the default relational database for new projects across most of the
