@@ -295,7 +295,7 @@ Its concurrency model is exactly this chapter: one thread for JavaScript, non-bl
 for everything else. That's why it handles many concurrent I/O-bound connections well and
 CPU-bound work poorly.
 
-> **🔄 Current (as of November 2026):** Node.js 26 became the Active LTS release on
+> **🔄 Current (as of January 2027):** Node.js 26 became the Active LTS release on
 > October 28, 2026; Node.js 24 is now in Maintenance LTS (supported until April 2028).
 > Even-numbered releases become LTS; starting with Node.js 27, Node moves to one major
 > release a year. Node can now run

@@ -314,7 +314,7 @@ mitigations like rolling back or scaling.
 a provider SDK for the agent loop, your observability backend's query API, Azure or Container Apps APIs
 for actions.
 
-> **🔄 Current (as of November 2026):** MCP (Model Context Protocol) has become the common way to expose
+> **🔄 Current (as of January 2027):** MCP (Model Context Protocol) has become the common way to expose
 > tools and data to AI assistants and agents, with official SDKs in several languages including C#,
 > TypeScript, Python and Rust, and support in major assistants and IDEs. The specification continues to
 > evolve: the 2026-07-28 revision made the protocol stateless (no initialization handshake or session

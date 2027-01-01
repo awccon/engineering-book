@@ -1,6 +1,6 @@
 # PostgreSQL Specifics
 
-> **🔄 Current (as of December 2026):** This book targets PostgreSQL 18 (released September
+> **🔄 Current (as of January 2027):** This book targets PostgreSQL 18 (released September
 > 2025), which added asynchronous I/O for faster reads, a built-in `uuidv7()` function,
 > virtual generated columns, and OAuth authentication support. PostgreSQL 19 (released
 > November 2026) is the newest major version, adding `REPACK (CONCURRENTLY)` to rewrite

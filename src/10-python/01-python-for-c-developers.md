@@ -1,6 +1,6 @@
 # Python for C# Developers
 
-> **🔄 Current (as of November 2026):** Python 3.15 (released October 2026) is the current
+> **🔄 Current (as of January 2027):** Python 3.15 (released October 2026) is the current
 > stable line; Python 3.14 (October 2025) remains fully supported. Python releases a new
 > minor version every October, each supported for five years. Examples here work on 3.12+.
 

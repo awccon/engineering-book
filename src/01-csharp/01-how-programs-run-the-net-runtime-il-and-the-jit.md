@@ -1,6 +1,6 @@
 # How Programs Run: The .NET Runtime, IL and the JIT
 
-> **🔄 Current (as of December 2026):** .NET 10 is the current Long-Term Support (LTS)
+> **🔄 Current (as of January 2027):** .NET 10 is the current Long-Term Support (LTS)
 > release, shipped November 2025 with C# 14. .NET 11, a Standard Term Support (STS) release
 > with C# 15, shipped on November 10, 2026. Code in this chapter targets .NET 10 (`net10.0`).
 

@@ -3,6 +3,13 @@
 Every update to the book is logged here, newest first. Updates are proposed as pull
 requests, reviewed, then merged.
 
+## 2027-01-01
+
+- Book V, Chapter 4: TypeScript 7.1 was released on December 17, 2026 and is the current version (stable `--target es2026`, new compiler API).
+- Book VI, Chapter 4: React Router v8 (June 17, 2026) is the current major version; requires React 19.2.7+ and Node 22.22+, ESM-only, `react-router-dom` removed. The chapter's code (imports from `react-router`) runs unchanged.
+- Book IX, Chapter 4: added that Azure Cache for Redis Enterprise/Enterprise Flash instances are disabled from April 1, 2027.
+- Re-verified and updated the "as of" month on 10 other callouts (.NET 10/11, PostgreSQL 18/19, Node.js LTS, React 19.3, Python 3.15, Rust 2024 edition, Idempotency-Key draft, MCP 2026-07-28 spec, Agent Framework, Aspire 17).
+
 ## 2026-12-01
 
 - Book I, Chapter 1: .NET 11 (STS, with C# 15) shipped on November 10, 2026; the book still targets .NET 10 (LTS).
