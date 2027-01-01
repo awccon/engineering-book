@@ -1,9 +1,10 @@
 # EF Core
 
-> **🔄 Current (as of October 2026):** EF Core 10 ships with .NET 10 (LTS), with the Npgsql
+> **🔄 Current (as of December 2026):** EF Core 10 ships with .NET 10 (LTS), with the Npgsql
 > provider `Npgsql.EntityFrameworkCore.PostgreSQL` 10.x. Recent additions referenced here:
 > `ExecuteUpdate`/`ExecuteDelete` (EF7+), complex types (EF8+, extended in 9 and 10),
-> named query filters and the `LeftJoin` LINQ operator (EF10).
+> named query filters and the `LeftJoin` LINQ operator (EF10). EF Core 11 shipped with .NET 11
+> (STS) in November 2026 and requires .NET 11; this book stays on EF Core 10 to match the LTS.
 
 Entity Framework Core is .NET's standard ORM (object-relational mapper). It maps classes
 to tables, translates LINQ into SQL, tracks changes to loaded objects, and generates

@@ -6,10 +6,13 @@ with React Router, server state with TanStack Query, and forms with validation t
 cooperates with the API's problem-details errors. Together they form the backbone of
 almost every React application that talks to an API.
 
-> **🔄 Current (as of October 2026):** This chapter uses React Router v7 (the successor to
-> both React Router v6 and Remix) in its client-side "data/declarative" modes, TanStack
-> Query v5, React Hook Form v7 and Zod. All have stable, widely adopted APIs; check their
-> docs for minor changes.
+> **🔄 Current (as of January 2027):** This chapter was written for React Router v7 (the
+> successor to both React Router v6 and Remix) in its client-side "data/declarative" modes,
+> TanStack Query v5, React Hook Form v7 and Zod. React Router v8 (June 2026) is the current
+> major version; it keeps all three modes, requires React 19.2.7+ and Node 22.22+, is
+> ESM-only and removes the `react-router-dom` package. The code here imports from
+> `react-router`, so it runs on v8 unchanged. All have stable, widely adopted APIs; check
+> their docs for minor changes.
 
 ---
 

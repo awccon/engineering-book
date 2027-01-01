@@ -88,10 +88,11 @@ builder.Services.AddOpenApi(o =>
 });
 ```
 
-> **🔄 Current (as of October 2026):** ASP.NET Core 10's built-in OpenAPI generation produces
+> **🔄 Current (as of December 2026):** ASP.NET Core 10's built-in OpenAPI generation produces
 > OpenAPI 3.1 documents by default and supports document, operation and schema
 > transformers. The exact transformer APIs evolved between .NET 9 and 10; check the docs for
-> your version.
+> your version. ASP.NET Core 11 makes OpenAPI 3.2 the default; if your client generator doesn't
+> support 3.2 yet, select an earlier document version explicitly.
 
 ### Export the document at build time
 

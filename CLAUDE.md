@@ -16,8 +16,8 @@ and depth.
   Version-specific facts go only in 🔄 callouts.
 - Target 4,000–7,000 words. Plain, direct prose; explain *why*; compare with C#/.NET when
   teaching other languages.
-- Current baseline (October 2026): .NET 10 / C# 14 (LTS), PostgreSQL 18, TypeScript 7.0 (native Go compiler, GA July 2026; 6.0 was the last JS-based),
-  React 19, Node 24 LTS, Python 3.14.
+- Current baseline (January 2027): .NET 10 / C# 14 (LTS; .NET 11 / C# 15 STS shipped Nov 2026), PostgreSQL 18 (19 released Nov 2026; examples target 18), TypeScript 7.1 (Dec 2026; 7.0 was the first native Go compiler release, GA July 2026; 6.0 was the last JS-based),
+  React 19 (19.3), React Router v8 (June 2026; book code written for v7, runs unchanged), Node 26 LTS (Node 24 in maintenance; book examples work on 24+), Python 3.15 (examples work on 3.12+), Vite 8 (Rolldown), Aspire 17.0 (book written against 13.x).
 
 ## Running project: Beacon
 
